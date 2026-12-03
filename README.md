@@ -11,4 +11,4 @@ I built this project because I am tired of our data and privacy being sold by "t
 * Imagine being untraceable.
 * Imagine being invisible.
 * Imagine leaving no central footprint behind.
-* Imagine being a ghost on the internet.
+
